@@ -145,10 +145,23 @@ header button{
     padding-top: 30px;
 }
 
-.sectionThree .aboutText {
+.aboutText {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    text-align: center;
+}
+
+.aboutText p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 0 0 20px;
+}
+
+.aboutText .signature span {
+    font-size: 28px;
+    font-style: italic;
+    color: var(--heading-color);
 }
 
 .sectionThree img {
