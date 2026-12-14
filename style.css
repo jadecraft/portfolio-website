@@ -54,14 +54,19 @@ header h1{
     padding-left: 30px;
 }
 
-header button{
-     -webkit-appearance: none;
+button {
+    margin: 3px;
+}
+
+.navButton button{
+    -webkit-appearance: none;
     appearance: none;
     background-color: var(--accent-color);
     color: var(--button-text);
     border: none;
     border-radius: 20px;
-    padding: 10px;
+    padding: 15px;
+    font-weight: bold;
 }
 
 #exploreButton {
@@ -69,13 +74,14 @@ header button{
     background-color: var(--primary-button-bg);
     color: var(--light-text);
     border-radius: 20px;
-    padding: 10px;
+    padding: 20px;
     border: none;
+    font-weight: bold;
 }
 
 #modeButton {
     border-radius: 20px;
-    padding: 10px;
+    padding: 15px;
     background-color: var(--accent-color);
     color: var(--secondary-bg);
     border: none;
@@ -85,8 +91,9 @@ header button{
     background-color: var(--accent-color);
     color: 	var(--button-text);
     border-radius: 20px;
-    padding: 10px;
+    padding: 20px;
     border: none;
+    font-weight: bold;
 }
 
 #exploreButton:hover{
@@ -353,11 +360,46 @@ header button{
 
     }
 
+    .navButton {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
     header h1{
         padding-left: 0;
     }
     #lineTwo {
         font-size: 32px;
+    }
+
+    .photoGallery {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .photoGallery img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .sectionTwo {
+        padding: 40px 20px;
+        margin: 0;
+        text-align: center;
+    }
+
+    .aboutText p{
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        text-align: center;
     }
 
     .sectionThree {
@@ -367,6 +409,36 @@ header button{
         text-align: center;
         gap: 30px;
         max-width: 100%;
+        padding: 30px 20px;
     }
 
+    .projectContainers {
+        width: 100%;
+        max-width: 350px;
+        padding: 15px;
+        box-sizing: border-box;
+        margin-bottom: 0;
+    }
+
+    .projectGallery {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .sectionSix {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .sectionSix h2 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .sectionSix a {
+        font-size: 32px;
+        padding: 10px;
+        display: inline-block;
+    }
 }
