@@ -1,0 +1,361 @@
+
+
+
+:root{
+    --main-bg: #F5F3EB;
+    --secondary-bg: #E5E9DC;
+    --header-bg: #20382B;
+    --text-color: #292E2A;
+    --heading-color: #20382B;
+    --accent-color: #A3B899;
+    --light-text: #F5F3EB;
+    --hover-color: #526B50;
+    --card-bg: #FDFCF8;
+    --border-color: #D2DACC;
+    --button-text: #20382B;
+    --primary-button-bg: #20382B;
+}
+
+.dark-mode{
+    --main-bg: #15271E;
+    --secondary-bg: #293F32;
+    --header-bg: #101C15;
+    --text-color: #E5E9DC;
+    --heading-color: #F5F3EB;
+    --accent-color: #A3B899;
+    --light-text: #F5F3EB;
+    --hover-color: #526B50;
+    --card-bg: #293F32;
+    --border-color: #526B50;
+    --button-text: #20382B;
+    --primary-button-bg: #526B50;
+}
+
+body{
+    margin: 0;
+    background-color: var(--main-bg);
+}
+
+header{
+    background-color: var(--header-bg);
+    color: var(--light-text);
+    border-radius: 5px;
+    display: flex;
+    height: 130px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-right: 30px;
+}
+
+header h1{
+    font-size: 40px;
+    padding-left: 30px;
+}
+
+header button{
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+}
+
+#exploreButton {
+    margin-bottom: 40px;
+    background-color: var(--primary-button-bg);
+    color: var(--light-text);
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+}
+
+#modeButton {
+    border-radius: 20px;
+    padding: 10px;
+    background-color: var(--accent-color);
+    color: var(--secondary-bg);
+    border: none;
+}
+
+#resumeButton{
+    background-color: var(--accent-color);
+    color: 	var(--button-text);
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+}
+
+#exploreButton:hover{
+    background-color: var(--hover-color);
+    color: var(--light-text);
+    cursor: pointer;
+}
+
+#resumeButton:hover{
+    background-color: var(--hover-color);
+    color: var(--light-text);
+    cursor: pointer;
+}
+.sectionTwo{
+    background-color:var(--main-bg);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-left: 30px;
+    margin: 40px;
+}
+
+#lineOne {
+    font-size: 20px;
+    color: var(--hover-color);
+}
+
+#lineTwo {
+    font-size: 60px;
+    font-weight: bold;
+    color: var(--heading-color);
+    text-align: center;
+    min-height: 2.5em;
+}
+
+#lineThree {
+    color: var(--text-color);
+    font-size: 20px;
+    padding-bottom: 30px;
+    
+}
+
+.sectionThree {
+    background-color: var(--secondary-bg);
+    padding: 40px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    flex-wrap: wrap;
+}
+
+.sectionThree h1 {
+    font-size: 30px;
+    color: 	var(--heading-color);
+}
+
+.sectionThree p {
+    font-size: 20px;
+    color: var(--text-color);
+    padding-top: 30px;
+}
+
+.sectionThree .aboutText {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.sectionThree img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid var(--border-color);
+}
+
+.photoGallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: row;
+    margin-bottom: 40px;
+}
+
+.sectionFour {
+    background-color: var(--main-bg);
+    color: var(--heading-color);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#cardImage{
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.projectContainers{
+    background-color: var(--card-bg);
+    max-width: 350px;
+    padding: 20px;
+    border-radius: 15px;
+    color: var(--text-color);
+    display:inline-flex;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 40px;
+    border: 2px solid var(--border-color);
+}
+
+.projectContainers h2 {
+    color: var(--heading-color);
+}
+
+#skillsList {
+    display: inline-flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+#skillsList p{
+    border: none;
+    background-color:var(--accent-color);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px;
+    font-weight: bold;
+    color: var(--button-text);
+}
+
+.containerLinks {
+    color: var(--secondary-bg);
+    font-size: 15px;
+    padding: 30px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.sectionFour a{
+    color: var(--heading-color);
+    text-decoration: none;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.sectionFive {
+    background-color: var(--secondary-bg);
+    padding: 40px;
+    color: var(--heading-color);
+}
+
+.sectionFive p {
+    display: inline-flex;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px;
+    font-weight: bold;
+    background-color: var(--accent-color);
+    color: var(--button-text);
+}
+
+.sectionSix {
+    background-color: var(--header-bg);
+    padding: 40px;
+    text-align: center;
+}
+
+.sectionSix h1 {
+    color: var(--light-text);
+}
+
+.sectionSix h2 {
+    color: var(--accent-color);
+}
+
+.sectionSix a {
+    color:var(--light-text);
+    font-size: 40px;
+    padding: 30px;
+    text-decoration: none;
+}
+
+.sectionSix a:hover {
+    color: var(--accent-color);
+}
+
+#upButton {
+    position: fixed;
+    z-index: 1000;
+    background-color: var(--accent-color);
+    color: var(--button-text);
+    bottom: 20px;
+    right: 20px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    border: none;
+    display: none;
+}
+
+#upButton:hover {
+    background-color: var(--hover-color);
+    color: var(--light-text);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#animatedText::after {
+    content: "|";
+    color: var(--heading-color);
+    margin-left: 4px;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    #animatedText::after{
+        animation: none;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+       
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+        padding: 20px;
+        align-items: center;
+
+    }
+
+    header h1{
+        padding-left: 0;
+    }
+    #lineTwo {
+        font-size: 32px;
+    }
+
+    .sectionThree {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+        max-width: 100%;
+    }
+
+}
