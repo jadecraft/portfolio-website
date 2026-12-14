@@ -146,10 +146,9 @@ header button{
 }
 
 .aboutText {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
     text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
 }
 
 .aboutText p {
@@ -172,22 +171,17 @@ header button{
     border: 2px solid var(--border-color);
 }
 
-.photoGallery{
+.projectGallery {
     display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
     flex-direction: row;
-    margin-bottom: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
 }
-
 .sectionFour {
     background-color: var(--main-bg);
     color: var(--heading-color);
     padding: 40px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
 }
 
 #cardImage{
