@@ -55,9 +55,13 @@ header h1{
 }
 
 header button{
+     -webkit-appearance: none;
+    appearance: none;
+    background-color: var(--accent-color);
+    color: var(--button-text);
+    border: none;
     border-radius: 20px;
     padding: 10px;
-    border: none;
 }
 
 #exploreButton {
